@@ -1,0 +1,226 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Free Website Build | Book a Call</title>
+    <style>
+      :root {
+        color-scheme: light dark;
+      }
+      * {
+        box-sizing: border-box;
+      }
+      body {
+        margin: 0;
+        font-family: "Inter", system-ui, -apple-system, BlinkMacSystemFont, sans-serif;
+        background: #05060a;
+        color: #fafafa;
+        line-height: 1.5;
+      }
+      .page {
+        min-height: 100vh;
+        display: flex;
+        flex-direction: column;
+        gap: 48px;
+        padding: 48px clamp(16px, 6vw, 80px);
+        background: radial-gradient(circle at top right, rgba(24, 144, 255, 0.25), transparent 55%),
+          radial-gradient(circle at 12% 20%, rgba(99, 102, 241, 0.35), transparent 50%);
+      }
+      header {
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        flex-wrap: wrap;
+        gap: 16px;
+      }
+      .logo {
+        font-weight: 700;
+        letter-spacing: 1px;
+      }
+      a {
+        color: inherit;
+        text-decoration: none;
+      }
+      .cta-button {
+        background: linear-gradient(120deg, #22d3ee, #3b82f6);
+        color: #05060a;
+        padding: 14px 28px;
+        border-radius: 999px;
+        font-weight: 600;
+        font-size: 16px;
+        border: none;
+        transition: transform 200ms ease, box-shadow 200ms ease;
+        display: inline-flex;
+        align-items: center;
+        gap: 8px;
+        box-shadow: 0 8px 24px rgba(17, 24, 39, 0.3);
+      }
+      .cta-button span {
+        font-size: 18px;
+      }
+      .cta-button:hover {
+        transform: translateY(-2px);
+        box-shadow: 0 12px 32px rgba(15, 23, 42, 0.45);
+      }
+      .hero {
+        display: grid;
+        grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+        gap: 32px;
+        align-items: center;
+      }
+      .hero h1 {
+        font-size: clamp(36px, 5vw, 56px);
+        margin: 0 0 16px;
+        line-height: 1.1;
+      }
+      .hero p {
+        margin: 0 0 24px;
+        color: rgba(250, 250, 250, 0.82);
+        font-size: 18px;
+      }
+      .card {
+        border: 1px solid rgba(250, 250, 250, 0.1);
+        border-radius: 24px;
+        padding: 28px;
+        background: rgba(9, 10, 15, 0.75);
+        backdrop-filter: blur(8px);
+      }
+      .metrics {
+        display: grid;
+        grid-template-columns: repeat(auto-fit, minmax(140px, 1fr));
+        gap: 16px;
+      }
+      .metric {
+        padding: 18px;
+        border-radius: 18px;
+        background: rgba(59, 130, 246, 0.08);
+        border: 1px solid rgba(59, 130, 246, 0.25);
+      }
+      .metric strong {
+        display: block;
+        font-size: 28px;
+        margin-bottom: 4px;
+      }
+      .section-title {
+        font-size: 20px;
+        font-weight: 600;
+        margin-bottom: 12px;
+      }
+      .list {
+        display: grid;
+        gap: 12px;
+      }
+      .list-item {
+        display: flex;
+        gap: 12px;
+        align-items: flex-start;
+      }
+      .tag {
+        display: inline-flex;
+        align-items: center;
+        gap: 6px;
+        background: rgba(15, 23, 42, 0.7);
+        border: 1px solid rgba(241, 245, 249, 0.2);
+        padding: 6px 12px;
+        border-radius: 999px;
+        font-size: 14px;
+      }
+      .footnote {
+        font-size: 13px;
+        color: rgba(250, 250, 250, 0.6);
+      }
+      footer {
+        font-size: 14px;
+        color: rgba(250, 250, 250, 0.6);
+        text-align: center;
+      }
+      @media (max-width: 600px) {
+        .page {
+          padding: 32px 18px;
+        }
+        header {
+          flex-direction: column;
+          align-items: flex-start;
+        }
+      }
+    </style>
+  </head>
+  <body>
+    <div class="page">
+      <header>
+        <div class="logo">Ragsites</div>
+        <a class="cta-button" href="https://calendar.app.google/Ypk96WxWr9GvoXsM9" target="_blank" rel="noopener">
+          <span>⬆</span>
+          Book Google Meet
+        </a>
+      </header>
+
+      <section class="hero">
+        <div>
+          <p class="tag">🚀 Free Website • Credibility Ready</p>
+          <h1>Launch a high‑trust website without spending a dollar.</h1>
+          <p>
+            Get a free modern website in exchange for a 1‑minute review about our service. That’s it—no catch,
+            just a credibility boost so you look legit the moment prospects search for you.
+          </p>
+          <a class="cta-button" href="https://calendar.app.google/Ypk96WxWr9GvoXsM9" target="_blank" rel="noopener">
+            <span>📅</span>
+            Reserve Your Slot
+          </a>
+          <p class="footnote">Spots are limited each week to keep every launch lightning fast.</p>
+        </div>
+        <div class="card">
+          <div class="section-title">What you get</div>
+          <div class="list">
+            <div class="list-item">
+              <span>✅</span>
+              <div>Custom one‑page website built for instant loading and mobile polish.</div>
+            </div>
+            <div class="list-item">
+              <span>✅</span>
+              <div>Messaging crafted to highlight social proof and services.</div>
+            </div>
+            <div class="list-item">
+              <span>✅</span>
+              <div>Hands‑off setup: domain connection and a lead capture form.</div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="metrics">
+        <div class="metric">
+          <strong>7 days</strong>
+          delivered from kickoff to launch
+        </div>
+        <div class="metric">
+          <strong>15+ sites</strong>
+          launched for local pros
+        </div>
+        <div class="metric">
+          <strong>100%</strong>
+          Google Meet walkthrough
+        </div>
+      </section>
+
+      <section class="card">
+        <div class="section-title">Simple process</div>
+        <div class="list">
+          <div class="list-item">
+            <span>①</span>
+            <div>Book your Google Meet and share your business goals.</div>
+          </div>
+          <div class="list-item">
+            <span>②</span>
+            <div>Review a personalized wireframe + copy draft within 72 hours.</div>
+          </div>
+        </div>
+      </section>
+
+      <footer>
+        Ready to look legit online? <a href="https://calendar.app.google/Ypk96WxWr9GvoXsM9" target="_blank" rel="noopener">Book a Google Meet</a> &nbsp;|&nbsp; Limited free slots weekly
+      </footer>
+    </div>
+  </body>
+</html>
